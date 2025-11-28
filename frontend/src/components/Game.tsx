@@ -83,7 +83,7 @@ export const Game: React.FC = () => {
       {/* Header */}
 
       <div className="game-header">
-        <h1>Puzzle Recognition Game</h1>
+        <h1>Pattern Recognition Game</h1>
         <div className="score-display">Score: {score}</div>
       </div>
 
