@@ -22,7 +22,7 @@ export const indexToCoords = (index: number): { row: number; col: number } => {
   };
 };
 
-// Game levels and there rules
+// Levels and rules
  
 export const levels: Level[] = [
   {
@@ -83,7 +83,7 @@ export const getFlashingSquares = (levelIndex: number): Set<number> => {
   return flashingSquares;
 };
 
-// generating feedback by comparing user selection with correct answer
+// comparing user selection with correct answer for feedback
 
 export const calculateFeedback = (
   selected: Set<number>,
