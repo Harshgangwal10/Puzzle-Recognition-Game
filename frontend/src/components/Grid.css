@@ -1,0 +1,67 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.grid-square {
+  aspect-ratio: 1;
+  background-color: #363451;
+  border: 2px solid #4e4d3a;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.grid-square:hover {
+  border-color: #00d4ff;
+  transform: scale(1.05);
+}
+
+.grid-square.flashing {
+  background-color: #00d4ff;
+  border-color: #00a8cc;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.6);
+}
+
+.grid-square.selected {
+  background-color: #00d4ff;
+ 
+}
+
+.grid-square.feedback-correct {
+  background-color: #00cc66;
+  border-color: #00994d;
+}
+
+.grid-square.feedback-incorrect {
+  background-color: #ff4444;
+  border-color: #cc0000;
+}
+
+.grid-square.feedback-missed {
+  background-color: #ff9900;
+  border-color: #cc7700;
+ 
+}
+
+.missed-indicator {
+  font-size: 24px;
+  color: white;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .grid-container {
+    max-width: 100%;
+    gap: 6px;
+    padding: 15px;
+  }
+}
